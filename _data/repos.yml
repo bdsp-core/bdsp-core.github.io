@@ -1144,6 +1144,20 @@
   category_slug: uncategorized
   topics: []
   sort_order: 10
+- name: clinical-associations-loue
+  description: Code accompanying Guazzo et al. — Clinical Associations of Cognitive
+    Performance in People with Late-Onset Unexplained Epilepsy. De-identified data
+    + DOI on bdsp.io.
+  url: https://github.com/bdsp-core/clinical-associations-loue
+  language: Jupyter Notebook
+  stars: 0
+  forks: 0
+  updated_at: '2026-12-02'
+  visibility: public
+  category: Uncategorized
+  category_slug: uncategorized
+  topics: []
+  sort_order: 10
 - name: cortex
   description: 'CORTEX (Continuous Optimization Response Testing for EEG eXpertise):
     an adaptive Bayesian test of how well a clinician reads an EEG. A joint particle-filter
