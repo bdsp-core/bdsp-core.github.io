@@ -444,9 +444,9 @@
     detection.
   url: https://github.com/bdsp-core/morgoth
   language: Python
-  stars: 15
+  stars: 16
   forks: 6
-  updated_at: '2026-11-24'
+  updated_at: '2026-12-05'
   visibility: public
   category: Seizures, IIIC Patterns & Spike Detection
   category_slug: seizures-iiic-patterns-spike-detection
