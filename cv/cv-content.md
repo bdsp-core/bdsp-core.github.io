@@ -1,4 +1,4 @@
-**Curriculum Vitae: updated December 6, 2026**
+**Curriculum Vitae: updated December 13, 2026**
 
 1.  **<span class="smallcaps">Identifying Data</span>**
 
@@ -80,7 +80,7 @@ Current Affiliation Stanford University
 
 5.  **<span class="smallcaps">Bibliography</span>**
 
-**Peer-reviewed original research (451 total, 5 in press, 10 submitted, 5 in review)**
+**Peer-reviewed original research (452 total, 5 in press, 10 submitted, 5 in review)**
 
 1.  Eliasmith C, **Westover MB**, Anderson CH. “A general framework for neurobiological modeling: An application to the vestibular system.” *Neurocomputing*. 2002. 46:1071-1076. PMCID: PMC6788744.
 
@@ -1008,6 +1008,8 @@ Current Affiliation Stanford University
 450. Goldenholz DM, Kerr WT, Chiang S, **Westover MB**, Sumner RL. False-positive catamenial epilepsy classification: A simulation study. Epilepsia. 2026 Nov 28. doi: 10.1002/epi.70639. Epub ahead of print. PMID: 43106108.
 
 451. Ng MC, **Westover MB**. Commentary on response to our commentary on "Stimulus-induced arousal with transient EEG improvement distinguishes nonictal from ictal GPD" and "When patients with CJD are misdiagnosed as having NCSE". Epilepsia. 2026 Nov 30. doi: 10.1002/epi.70630. Epub ahead of print. PMID: 43109663.
+
+452. Trombin Marques M, Bao K, Meyer B, Lieberman O, Narula S, Otero M, Velasquez G, Houston P, Peterson K, Hayman A, Gandhi S, Narvid J, Talbott J, Mu W, Hendrickson CM, Zier L, Beekman R, Mizrahi M, Shah SO, Hefton S, Foreman B, Osman G, Rabinstein A, Maciel CB, Haider H, Forgacs P, Hu X, Sampaio Silva G, **Westover MB**, Smith W, Hemphill JC, Lee JW, Amorim E, Critical Care Electroencephalogram Monitoring Research Consortium. Prevalence and patterns of acute cerebral infarctions in comatose survivors of cardiac arrest. Resuscitation. 2026 Nov 27;230:111418. doi: 10.1016/j.resuscitation.2026.111418. Epub ahead of print. PMID: 43103576.
 
 **Peer-reviewed publications (accepted, in press)**
 
