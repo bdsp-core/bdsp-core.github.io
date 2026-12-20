@@ -329,9 +329,9 @@
   description: Predicting acute respiratory instability from CPAP waveform morphology.
   url: https://github.com/bdsp-core/Morphological-Prediction-of-CPAP-Associated-Acute-Respiratory-Instability
   language: Python
-  stars: 0
+  stars: 1
   forks: 1
-  updated_at: '2025-06-05'
+  updated_at: '2026-12-19'
   visibility: public
   category: Breathing & Respiratory
   category_slug: breathing-respiratory
