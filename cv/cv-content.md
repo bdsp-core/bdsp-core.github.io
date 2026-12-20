@@ -1,4 +1,4 @@
-**Curriculum Vitae: updated December 13, 2026**
+**Curriculum Vitae: updated December 20, 2026**
 
 1.  **<span class="smallcaps">Identifying Data</span>**
 
@@ -80,7 +80,7 @@ Current Affiliation Stanford University
 
 5.  **<span class="smallcaps">Bibliography</span>**
 
-**Peer-reviewed original research (452 total, 5 in press, 10 submitted, 5 in review)**
+**Peer-reviewed original research (454 total, 5 in press, 10 submitted, 5 in review)**
 
 1.  Eliasmith C, **Westover MB**, Anderson CH. “A general framework for neurobiological modeling: An application to the vestibular system.” *Neurocomputing*. 2002. 46:1071-1076. PMCID: PMC6788744.
 
@@ -1010,6 +1010,10 @@ Current Affiliation Stanford University
 451. Ng MC, **Westover MB**. Commentary on response to our commentary on "Stimulus-induced arousal with transient EEG improvement distinguishes nonictal from ictal GPD" and "When patients with CJD are misdiagnosed as having NCSE". Epilepsia. 2026 Nov 30. doi: 10.1002/epi.70630. Epub ahead of print. PMID: 43109663.
 
 452. Trombin Marques M, Bao K, Meyer B, Lieberman O, Narula S, Otero M, Velasquez G, Houston P, Peterson K, Hayman A, Gandhi S, Narvid J, Talbott J, Mu W, Hendrickson CM, Zier L, Beekman R, Mizrahi M, Shah SO, Hefton S, Foreman B, Osman G, Rabinstein A, Maciel CB, Haider H, Forgacs P, Hu X, Sampaio Silva G, **Westover MB**, Smith W, Hemphill JC, Lee JW, Amorim E, Critical Care Electroencephalogram Monitoring Research Consortium. Prevalence and patterns of acute cerebral infarctions in comatose survivors of cardiac arrest. Resuscitation. 2026 Nov 27;230:111418. doi: 10.1016/j.resuscitation.2026.111418. Epub ahead of print. PMID: 43103576.
+
+453. Conrad EC, Chang E, Xie K, Aguila CA, Kim J, Shi H, Ojemann WKS, Jing J, **Westover MB**, Sinha SR, Litt B, Davis KA, Cao Q, Ellis CA. Association Between Interictal Spike Rate and Seizure Frequency in Outpatients With Epilepsy. Neurology. 2027 Jan 12;108(1):e218834. doi: 10.1212/WNL.0000000000218834. Epub 2026 Dec 15. PMID: 43191932; PMCID: PMC13884667.
+
+454. Nascimento FA, Yuan D, **Westover MB**. Reforming EEG Training Standards: The Case for Minimum EEG Case Requirements. J Clin Neurophysiol. 2026 Dec 17. doi: 10.1097/WNP.0000000000001326. Epub ahead of print. PMID: 43204776.
 
 **Peer-reviewed publications (accepted, in press)**
 
