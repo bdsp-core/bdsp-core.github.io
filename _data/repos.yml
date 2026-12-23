@@ -445,7 +445,7 @@
   url: https://github.com/bdsp-core/morgoth
   language: Python
   stars: 16
-  forks: 6
+  forks: 7
   updated_at: '2026-12-05'
   visibility: public
   category: Seizures, IIIC Patterns & Spike Detection
@@ -1368,7 +1368,7 @@
     BIDS-compliant dataset and uploading to the Brain Data Science Platform (BDSP).
   url: https://github.com/bdsp-core/Neurotech-EEG-Wrangling
   language: Python
-  stars: 1
+  stars: 4
   forks: 1
   updated_at: '2026-12-22'
   visibility: public
