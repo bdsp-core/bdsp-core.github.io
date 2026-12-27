@@ -1,4 +1,4 @@
-**Curriculum Vitae: updated December 20, 2026**
+**Curriculum Vitae: updated December 27, 2026**
 
 1.  **<span class="smallcaps">Identifying Data</span>**
 
@@ -80,7 +80,7 @@ Current Affiliation Stanford University
 
 5.  **<span class="smallcaps">Bibliography</span>**
 
-**Peer-reviewed original research (454 total, 5 in press, 10 submitted, 5 in review)**
+**Peer-reviewed original research (455 total, 5 in press, 10 submitted, 5 in review)**
 
 1.  Eliasmith C, **Westover MB**, Anderson CH. “A general framework for neurobiological modeling: An application to the vestibular system.” *Neurocomputing*. 2002. 46:1071-1076. PMCID: PMC6788744.
 
@@ -1014,6 +1014,8 @@ Current Affiliation Stanford University
 453. Conrad EC, Chang E, Xie K, Aguila CA, Kim J, Shi H, Ojemann WKS, Jing J, **Westover MB**, Sinha SR, Litt B, Davis KA, Cao Q, Ellis CA. Association Between Interictal Spike Rate and Seizure Frequency in Outpatients With Epilepsy. Neurology. 2027 Jan 12;108(1):e218834. doi: 10.1212/WNL.0000000000218834. Epub 2026 Dec 15. PMID: 43191932; PMCID: PMC13884667.
 
 454. Nascimento FA, Yuan D, **Westover MB**. Reforming EEG Training Standards: The Case for Minimum EEG Case Requirements. J Clin Neurophysiol. 2026 Dec 17. doi: 10.1097/WNP.0000000000001326. Epub ahead of print. PMID: 43204776.
+
+455. Tăuțan AM, Fernandes MP, Sarami M, Sartipi S, Cheng D, Jing J, Kim J, Struck AF, **Westover MB**, Zafar SF. Epileptiform Activity Burden and Clinical Outcomes in 20,675 Hospitalized Patients: Retrospective Multicenter Cohort Study. Ann Neurol. 2026 Dec 24. doi: 10.1002/ana.78418. Epub ahead of print. PMID: 43237117.
 
 **Peer-reviewed publications (accepted, in press)**
 
