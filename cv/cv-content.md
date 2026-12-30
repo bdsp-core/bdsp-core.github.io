@@ -48,7 +48,13 @@ Current Affiliation Stanford University
 
 **Other Appointments:**
 
-2022 to present Director, Critical Care EEG Monitoring Service, BIDMC
+5/26 – present Division Chief, Adult Epilepsy, Stanford University
+
+5/26 – present Director, Stanford Epilepsy Center
+
+5/26 – present Director, Stanford Neurology AI Center
+
+2022 to 2026 Director, Critical Care EEG Monitoring Service, BIDMC
 
 4.  **<span class="smallcaps">Honors and Awards</span>**
 
@@ -1081,12 +1087,6 @@ Current Affiliation Stanford University
 
 **Current:**
 
-09/2021 – 05/2026 Funder: NIH-NINDS (R01 AG073410)
-
-> Title: Comparative Safety of Seizure Prophylaxis within the Medicare Program
->
-> Role: Co-Investigator (PI: Lidia Maria Moura)
-
 05/2021 – 04/2026 Funder: NIH-NINDS (R01 NS120947)
 
 > Title: Establishing a Brain Health Index from the Sleep Electroencephalogram
@@ -1129,25 +1129,31 @@ Role: Co-Investigator (PI: Sahar F. Zafar)
 >
 > Role: Co-Investigator (PI: Eyal Kimchi, via Northwestern subcontract)
 
-09/2023 – 09/2025 Funder: NIH-NIA (R21 AG085495)
+07/2026 – 01/2027 Funder: ARPA-H (OT 1AY2AX000237)
 
-> Title: Development of Novel Polysomnography-Based Digital Biomarkers to Predict Alzheimer’s Disease and Parkinson’s Disease
+Title: Sleep Health Data Commons
 
-Role: Co-Investigator (PI: Yue Leng, via UCSF subcontract)
+Role: PI
 
-02/2025 – 02/2026 Funder: Takeda (PO8001791544)
+09/2026 – 04/2031 Funder: NIH-NINDS (R01 NS144052)
 
-> Title: Analysis of Risk of Narcolepsy through Clinical Notes
->
-> Role: PI
+Title: Enabling Point of Care Diagnosis of Epilepsy in Underserved Populations
+
+Role: Co-Investigator (PI: Eyal Kimchi, via Northwestern subcontract)
+
+12/2025 – 11/2030 Funder: NIH
+
+Title: Leveraging Clinical Data and Automation to Predict Epilepsy After TBI
+
+Role: Co-Investigator (PI: Jennifer Kim)
+
+07/2025 – 06/2030 Funder: NIH-NINDS (1UG3NS143749-01)
+
+Title: Continuous Monitoring of Pain Using Facial Expressions in the ICU Environment (COMPANION)
+
+Role: Co-Investigator (PI: Hao Deng)
 
 **Submitted:**
-
-12/2025 – 11/2030 Funder: NIH (Pending)
-
-> Title: Leveraging Clinical Data and Automation to Predict Epilepsy After TBI
->
-> Role: Co-Investigator (PI: Jennifer Kim)
 
 12/2025 – 11/2030 Funder: NIH (Pending)
 
@@ -1155,11 +1161,35 @@ Role: Co-Investigator (PI: Yue Leng, via UCSF subcontract)
 >
 > Role: Co-Investigator (PI: Adrian Dalca)
 
-12/2025 – 11/2030 Funder: NIH-NINDS (Pending)
+07/2027 – 06/2032 Funder: NIH-NINDS (Pending)
 
-> Title: Automating Critical Care Electroencephalography Using AI Foundation Models
->
-> Role: PI
+Title: Multimodal Foundation Models for EEG (ECLAIR)
+
+Role: Contact MPI (with Jimeng Sun, UIUC)
+
+07/2027 – 06/2032 Funder: NIH-NINDS (Pending)
+
+Title: Democratized EEG Analysis for Pediatric Epilepsy (DEAPEP)
+
+Role: Contact MPI (with Christopher Lee-Messer and Jurriaan Peters)
+
+07/2027 – 06/2029 Funder: NIH-NINDS (Pending)
+
+Title: Risk Prediction and EEG Detection of Cefepime-Induced Neurotoxicity (CINEMON)
+
+Role: Co-Investigator (PI: Shibani Mukerji)
+
+07/2027 – 06/2032 Funder: NIH (Pending)
+
+Title: Clinical Implementation of HYDRA: A Multitask EEG Foundation Model for Precision Neurocritical Care
+
+Role: Multiple PI / Stanford Site PI (Contact PI: Sahar Zafar, MGH)
+
+TBD (1.5 years) Funder: NSF (IDSS; Pending)
+
+Title: FORGE: Federated Operations, Research & Governance Environment
+
+Role: Stanford Site PI (PI: Dawn King, Univ. of Kansas Medical Center)
 
 12/2027 – 11/2030 Funder: NIH (Pending)
 
@@ -1167,13 +1197,25 @@ Role: Co-Investigator (PI: Yue Leng, via UCSF subcontract)
 >
 > Role: Co-Investigator (PI: Farrah Mateen)
 
-07/2025 – 06/2030 Funder: NIH-NINDS (1UG3NS143749-01)
-
-> Title: Continuous Monitoring of Pain Using Facial Expressions in the ICU Environment (COMPANION)
->
-> Role: Co-Investigator (PI: Hao Deng)
-
 **Completed:**
+
+09/2021 – 05/2026 Funder: NIH-NINDS (R01 AG073410)
+
+Title: Comparative Safety of Seizure Prophylaxis within the Medicare Program
+
+Role: Co-Investigator (PI: Lidia Maria Moura)
+
+09/2023 – 09/2025 Funder: NIH-NIA (R21 AG085495)
+
+Title: Development of Novel Polysomnography-Based Digital Biomarkers to Predict Alzheimer’s Disease and Parkinson’s Disease
+
+Role: Co-Investigator (PI: Yue Leng, via UCSF subcontract)
+
+02/2025 – 02/2026 Funder: Takeda (PO8001791544)
+
+Title: Analysis of Risk of Narcolepsy through Clinical Notes
+
+Role: PI
 
 2012 – 2014 Funder: American Brain Foundation Clinical Research Training Fellowship
 
@@ -1549,7 +1591,7 @@ Role: Co-Investigator (PI: Yue Leng, via UCSF subcontract)
 
 **<u>Teaching during Stanford appointment:</u>**
 
-None.
+Course Director, Neurology AI Course, Stanford University (Jan–Jun 2027)
 
 **<u>Teaching prior to Stanford:</u>**
 
@@ -1580,19 +1622,19 @@ None.
 
 *Clinical Supervisory and Training*
 
-| 2012– | Supervisor, MGH Adult Epilepsy Clinic (½-day session per week). |
+| 2012–2022 | Supervisor, MGH Adult Epilepsy Clinic (½-day session per week). |
 |----|----|
-| 2012– | Attending Physician, MGH Inpatient Neurology Service (2-week block per year), supervising neurology residents and Harvard medical students. |
-| 2012– | Attending Physician, MGH General Neurology Consult Service (2-week block per year), supervising neurology residents. |
-| 2012– | Director, MGH Critical Care EEG Monitoring Service (≈10 weeks per year), supervising Epilepsy and Clinical Neurophysiology Fellows. |
-| 2012– | Attending, MGH Epilepsy Monitoring Unit (≈6 weeks per year), supervising Epilepsy and Clinical Neurophysiology Fellows. |
-| 2012– | Faculty, Outpatient EEG Reading Service (≈2 days per month), supervising Epilepsy and Clinical Neurophysiology Fellows. |
+| 2012–2022 | Attending Physician, MGH Inpatient Neurology Service (2-week block per year), supervising neurology residents and Harvard medical students. |
+| 2012–2022 | Attending Physician, MGH General Neurology Consult Service (2-week block per year), supervising neurology residents. |
+| 2012–2022 | Director, MGH Critical Care EEG Monitoring Service (≈10 weeks per year), supervising Epilepsy and Clinical Neurophysiology Fellows. |
+| 2012–2022 | Attending, MGH Epilepsy Monitoring Unit (≈6 weeks per year), supervising Epilepsy and Clinical Neurophysiology Fellows. |
+| 2012–2022 | Faculty, Outpatient EEG Reading Service (≈2 days per month), supervising Epilepsy and Clinical Neurophysiology Fellows. |
 
 *Research Supervisory and Training Responsibilities*
 
-| 2012– | Supervisor of postdoctoral research fellows (average 5–10 fellows per year), Massachusetts General Hospital. |
+| 2012–2022 | Supervisor of postdoctoral research fellows (average 5–10 fellows per year), Massachusetts General Hospital. |
 |----|----|
-| 2012– | Supervisor of graduate students (average 2–4 per year), Massachusetts General Hospital and MIT. |
+| 2012–2022 | Supervisor of graduate students (average 2–4 per year), Massachusetts General Hospital and MIT. |
 
 10. **<span class="smallcaps">Trainees</span>**
 
@@ -1640,7 +1682,7 @@ None.
 | Daniel Goldenholz, MD, PhD (K23) | 2022–present |
 | Peter Hadar, MD, PhD             | 2022–present |
 | Wan Yee Kong, MD, MSc            | 2022–2025    |
-| James Luccarelli, MD, PhD        | 2022–present |
+| James Luccarelli, MD, PhD (K23)  | 2022–present |
 | Callison Alcott, MD, PhD         | 2023–present |
 | Sarah Wahlster, MD               | 2011–2012    |
 | Craig Williamson, MD             | 2011–2012    |
