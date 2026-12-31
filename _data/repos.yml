@@ -29,7 +29,7 @@
   url: https://github.com/bdsp-core/CAISR-App
   language: Python
   stars: 26
-  forks: 9
+  forks: 10
   updated_at: '2026-10-12'
   visibility: public
   category: Sleep Staging & Sleep AI
@@ -368,7 +368,7 @@
   url: https://github.com/bdsp-core/grond
   language: Python
   stars: 0
-  forks: 0
+  forks: 1
   updated_at: '2026-09-28'
   visibility: public
   category: Seizures, IIIC Patterns & Spike Detection
@@ -407,7 +407,7 @@
   url: https://github.com/bdsp-core/IIIC-Frequency-Analysis-2
   language: Jupyter Notebook
   stars: 2
-  forks: 1
+  forks: 2
   updated_at: '2026-10-02'
   visibility: public
   category: Seizures, IIIC Patterns & Spike Detection
@@ -984,7 +984,7 @@
   url: https://github.com/bdsp-core/Harvard-EEG-Database-Tools
   language: Jupyter Notebook
   stars: 22
-  forks: 2
+  forks: 3
   updated_at: '2026-11-14'
   visibility: public
   category: Data Platforms & Infrastructure
@@ -1407,7 +1407,7 @@
   url: https://github.com/bdsp-core/spectral-smoothing-vs-multitaper
   language: TeX
   stars: 0
-  forks: 0
+  forks: 1
   updated_at: '2026-09-29'
   visibility: public
   category: Uncategorized
