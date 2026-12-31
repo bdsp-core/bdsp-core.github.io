@@ -1139,7 +1139,7 @@ Role: PI
 
 Title: Enabling Point of Care Diagnosis of Epilepsy in Underserved Populations
 
-Role: Co-Investigator (PI: Eyal Kimchi, via Northwestern subcontract)
+Role: Co-Investigator (PI: Farrah Mateen, via Northwestern subcontract)
 
 12/2025 – 11/2030 Funder: NIH
 
