@@ -51,6 +51,13 @@ Change one constant of nature and see what happens. Five simulations cover gravi
 
 [**Launch Fine-Tuning Lab →**](https://mb-westover.github.io/fine-tuning-lab/)
 
+### Two self-study courses: theory of computation and combinatorics
+Interactive study versions of two free textbooks, with short daily sessions, quizzes, review cards, and animations. These are private study copies, so they need a password. Anyone can read the books themselves: [*Introduction to Theoretical Computer Science*](https://introtcs.org) by Boaz Barak and [*Combinatorics Through Guided Discovery*](https://bogart.openmathbooks.org) by Kenneth Bogart.
+
+[**Open theory of computation →**](https://tcs-course.vercel.app) (password needed)
+
+[**Open combinatorics →**](https://tcs-course.vercel.app/combinatorics/) (password needed)
+
 ### Dynamotype onset/offset trainer
 A quiz tool to help you learn to recognize seizure **dynamotypes** — the characteristic onset and offset patterns of seizures. It drills you on the dynamotype taxonomy from Stacey and colleagues' "Dynamotypes for Dummies" toolbox and atlas.
 
